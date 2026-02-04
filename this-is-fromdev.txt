@@ -21,6 +21,7 @@ git push origin <branch-name>
 git pull origin <branch-name>
 
 # Create a new branch
+ho
 git branch <branch-name>
 
 # Switch to a branch
