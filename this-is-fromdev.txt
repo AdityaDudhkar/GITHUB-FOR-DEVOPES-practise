@@ -1,0 +1,39 @@
+# Initialize a new Git repository
+git init
+
+# Clone an existing repository
+git clone <repository-url>
+
+# Check status of your working directory
+git status
+
+# Stage changes for commit
+git add <file>
+git add .
+
+# Commit your changes
+git commit -m "commit message"
+
+# Push changes to remote repository
+git push origin <branch-name>
+
+# Pull changes from remote repository
+git pull origin <branch-name>
+
+# Create a new branch
+git branch <branch-name>
+
+# Switch to a branch
+git checkout <branch-name>
+
+# View commit history
+git log
+
+# View differences
+git diff
+
+# Undo changes in working directory
+git checkout -- <file>
+
+# Undo last commit (keep changes)
+git reset --soft HEAD~1
