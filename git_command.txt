@@ -8,6 +8,5 @@ git commit -m "added testing file"
 rm testing.py
 ls
 git restore testing.py
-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
 git push origin master
 git remote -v
